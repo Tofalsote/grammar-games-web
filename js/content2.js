@@ -1,4 +1,4 @@
-/* Contenido de 2º ASIR (Inglés II): mismo formato que content.js.
+/* Contenido de 2º (Inglés II): mismo formato que content.js.
    Aquí sec es el número de bloque de la unidad (0, 1, 2) y cada unidad trae sus nombres de bloque en secs. */
 (function () {
   'use strict';

@@ -3,10 +3,10 @@
   'use strict';
 
   const { VERBS, RAIN, SWIPE } = window.CONTENT;
-  /* Dos cursos: 1º ASIR (Inglés I, content.js) y 2º ASIR (Inglés II, content2.js). */
+  /* Dos cursos: 1º (Inglés I, content.js) y 2º (Inglés II, content2.js). */
   const COURSES = [
-    { id: 'c1', short: '1º', name: '1º ASIR', subject: 'Inglés I', pages: '07', all: 'all', units: window.CONTENT.UNITS },
-    { id: 'c2', short: '2º', name: '2º ASIR', subject: 'Inglés II', pages: '09', all: 'all2', units: (window.CONTENT2 || { UNITS: [] }).UNITS },
+    { id: 'c1', short: '1º', name: '1º', subject: 'Inglés I', pages: '07', all: 'all', units: window.CONTENT.UNITS },
+    { id: 'c2', short: '2º', name: '2º', subject: 'Inglés II', pages: '09', all: 'all2', units: (window.CONTENT2 || { UNITS: [] }).UNITS },
   ];
   const UNITS = COURSES.flatMap((c) => c.units);
   const EXTRAS = window.CONTENT.EXTRAS.concat([
@@ -154,11 +154,11 @@
     { id: 'u3', icon: '✈️', name: '1º · Unit 3 superada', how: 'Completa las 6 lecciones de la unidad 3 de Inglés I.' },
     { id: 'u4', icon: '💻', name: '1º · Unit 4 superada', how: 'Completa las 6 lecciones de la unidad 4 de Inglés I.' },
     { id: 'u5', icon: '🌦️', name: '1º · Unit 5 superada', how: 'Completa las 7 lecciones de la unidad 5 de Inglés I.' },
-    { id: 'all', icon: '👑', name: 'Inglés I completo', how: 'Completa las 31 lecciones de 1º ASIR.' },
+    { id: 'all', icon: '👑', name: 'Inglés I completo', how: 'Completa las 31 lecciones de 1º.' },
     { id: 'b1', icon: '💼', name: '2º · Unit 1 superada', how: 'Completa las 8 lecciones de la unidad 1 de Inglés II.' },
     { id: 'b2', icon: '🕰️', name: '2º · Unit 2 superada', how: 'Completa las 8 lecciones de la unidad 2 de Inglés II.' },
     { id: 'b3', icon: '🔮', name: '2º · Unit 3 superada', how: 'Completa las 8 lecciones de la unidad 3 de Inglés II.' },
-    { id: 'all2', icon: '🎓', name: 'Inglés II completo', how: 'Completa las 24 lecciones de 2º ASIR.' },
+    { id: 'all2', icon: '🎓', name: 'Inglés II completo', how: 'Completa las 24 lecciones de 2º.' },
     { id: 'rush', icon: '⏱️', name: 'Hora punta', how: 'Acierta 12 preguntas en un contrarreloj.' },
     { id: 'hunt', icon: '🔎', name: 'Ojo de lince', how: 'Corrige todos los errores de un texto.' },
     { id: 'huntall', icon: '🕵️', name: 'Detective', how: 'Corrige todos los textos de la caza de errores de un curso.' },
@@ -440,7 +440,7 @@
             <button type="button" class="link" data-course="${other.id}">o cambia a ${other.name} · ${other.subject} →</button>
           </div>
         </div>
-        <div class="stamp" aria-hidden="true"><span><b>${course.short}</b>ASIR<br>${CL.reduce((a, l) => a + l.ex.length, 0)} retos</span></div>
+        <div class="stamp" aria-hidden="true"><span><b>${course.short}</b>curso<br>${CL.reduce((a, l) => a + l.ex.length, 0)} retos</span></div>
       </section>
       <div class="sec-title"><h2>Units</h2><span>${course.subject} · ${course.units.length} units · ${CL.length} lecciones</span></div>
       <div class="units">`;

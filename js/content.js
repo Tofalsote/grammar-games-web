@@ -1023,7 +1023,7 @@
             ['Adjectives', "I'm bored, it's boring · I'm tired, it's tiring"],
             ['At work', 'Wear gloves · Wash your hands · Save your files'],
           ],
-          tip: 'Fórmula para cada pregunta: opinión (In my opinion…) + motivo (because…) + un ejemplo de tu ciclo. En ASIR: Save your files, Back up the server, Don\'t share your password.',
+          tip: 'Fórmula para cada pregunta: opinión (In my opinion…) + motivo (because…) + un ejemplo de tu ciclo. Por ejemplo: Save your files, Back up the server, Don\'t share your password.',
           examples: ['I usually go to school by bus because it is cheap.', "What's the weather like today?", 'In my opinion, the train is more comfortable.', 'I prefer sunny days because I can go out.', 'At work we save our files every hour.'],
           ex: [
             { t: 'choice', q: "What's the weather ___ today?", o: ['like', 'as', 'how'], a: 0, why: "What's the weather like? = ¿qué tiempo hace?" },

@@ -1,7 +1,7 @@
 GRAMMAR GAMES
 =============
 
-Repasa la gramatica de Ingles I (1o ASIR) e Ingles II (2o ASIR) jugando:
+Repasa la gramatica de Ingles I (1o) e Ingles II (2o) jugando:
 fichas de teoria, ejercicios y minijuegos. Elige el curso con el boton 1o / 2o de arriba.
 
 COMO ABRIRLO

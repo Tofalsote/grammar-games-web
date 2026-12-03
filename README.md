@@ -1,6 +1,6 @@
 # Grammar Games
 
-Web para repasar la gramática de inglés de **1º ASIR (Inglés I)** y **2º ASIR (Inglés II)** jugando.
+Web para repasar la gramática de inglés de **1º (Inglés I)** y **2º (Inglés II)** jugando.
 El selector «1º | 2º» de la cabecera cambia de curso; cada uno tiene sus lecciones, juegos, repaso y chuleta, y los puntos y logros son comunes.
 Todo ocurre en el navegador: no necesita instalación, servidor ni Internet.
 
@@ -13,7 +13,7 @@ Funciona en Windows, macOS y Linux con un navegador actual (Chrome, Edge, Firefo
 
 ## Qué tiene
 
-### 1º ASIR · Inglés I
+### 1º · Inglés I
 
 - **31 lecciones**, una por cada página de los apuntes: ficha con la regla, la tabla, un truco y ejemplos que se pueden escuchar.
   - Unit 1 · Daily-life routine: pronombres y contables, present simple, past simple, will / going to, rutina diaria, carta informal.
@@ -24,7 +24,7 @@ Funciona en Windows, macOS y Linux con un navegador actual (Chrome, Edge, Firefo
 - **291 ejercicios** de seis tipos: elegir, escribir el hueco, ordenar la frase, encontrar y corregir el error, unir parejas y clasificar.
 - **Minijuegos**: un contrarreloj y una caza de errores por unidad, más la Forja de verbos irregulares (U1), la Lluvia de preposiciones (U2), Formal o informal (U3), Futuro exprés (U4) y ¿Bored o boring? (U5).
 - **Extra**: repaso de fallos (lo que fallas vuelve hasta que lo aciertas a la primera) y dictado con la voz del navegador.
-### 2º ASIR · Inglés II
+### 2º · Inglés II
 
 - **24 lecciones**, una por página de los apuntes:
   - Unit 1 · Present verb tenses: presente simple y continuo, preguntas y tiempo, present perfect, present perfect continuous, los cuatro tiempos y cómo elegir.
@@ -41,8 +41,8 @@ Funciona en Windows, macOS y Linux con un navegador actual (Chrome, Edge, Firefo
 
 | Archivo | Contenido |
 | --- | --- |
-| `js/content.js` | 1º ASIR: teoría, ejercicios, textos de la caza de errores, verbos, frases de la lluvia y de Formal o informal |
-| `js/content2.js` | 2º ASIR: teoría, ejercicios, caza de errores, Detective de tiempos y Condicionales |
+| `js/content.js` | 1º: teoría, ejercicios, textos de la caza de errores, verbos, frases de la lluvia y de Formal o informal |
+| `js/content2.js` | 2º: teoría, ejercicios, caza de errores, Detective de tiempos y Condicionales |
 | `js/app.js` | Interfaz, motor de ejercicios, minijuegos, puntos, logros, voz y chuleta |
 | `css/style.css` | Diseño y colores (variables al principio del archivo) |
 
