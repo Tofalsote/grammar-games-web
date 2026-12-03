@@ -15,12 +15,14 @@ Funciona en Windows, macOS y Linux con un navegador actual (Chrome, Edge, Firefo
 
 ### 1º ASIR · Inglés I
 
-- **18 lecciones**, una por cada página de los apuntes: ficha con la regla, la tabla, un truco y ejemplos que se pueden escuchar.
+- **31 lecciones**, una por cada página de los apuntes: ficha con la regla, la tabla, un truco y ejemplos que se pueden escuchar.
   - Unit 1 · Daily-life routine: pronombres y contables, present simple, past simple, will / going to, rutina diaria, carta informal.
   - Unit 2 · Culture and society: in/on/at y this/that, presente simple y continuo, past simple y present perfect, familia, casa y ciudad, conectores.
   - Unit 3 · Free time and travelling: question words, pasado simple y continuo, past perfect, vocabulario de viajes, trip/journey/travel, redacción formal.
-- **161 ejercicios** de seis tipos: elegir, escribir el hueco, ordenar la frase, encontrar y corregir el error, unir parejas y clasificar.
-- **Minijuegos**: un contrarreloj y una caza de errores por unidad, más la Forja de verbos irregulares (U1), la Lluvia de preposiciones (U2) y Formal o informal (U3).
+  - Unit 4 · Technology and communication: adverbios, orden y formación de adverbios, tiempos de futuro, comunicarse en el trabajo, herramientas digitales, email a atención al cliente.
+  - Unit 5 · Climate and transport: imperativo, adjetivos -ed / -ing y su orden, el tiempo, speaking, transporte público, en la estación, historia corta.
+- **291 ejercicios** de seis tipos: elegir, escribir el hueco, ordenar la frase, encontrar y corregir el error, unir parejas y clasificar.
+- **Minijuegos**: un contrarreloj y una caza de errores por unidad, más la Forja de verbos irregulares (U1), la Lluvia de preposiciones (U2), Formal o informal (U3), Futuro exprés (U4) y ¿Bored o boring? (U5).
 - **Extra**: repaso de fallos (lo que fallas vuelve hasta que lo aciertas a la primera) y dictado con la voz del navegador.
 ### 2º ASIR · Inglés II
 

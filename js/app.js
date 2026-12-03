@@ -152,17 +152,21 @@
     { id: 'u1', icon: '☕', name: '1º · Unit 1 superada', how: 'Completa las 6 lecciones de la unidad 1 de Inglés I.' },
     { id: 'u2', icon: '🏙️', name: '1º · Unit 2 superada', how: 'Completa las 6 lecciones de la unidad 2 de Inglés I.' },
     { id: 'u3', icon: '✈️', name: '1º · Unit 3 superada', how: 'Completa las 6 lecciones de la unidad 3 de Inglés I.' },
-    { id: 'all', icon: '👑', name: 'Inglés I completo', how: 'Completa las 18 lecciones de 1º ASIR.' },
+    { id: 'u4', icon: '💻', name: '1º · Unit 4 superada', how: 'Completa las 6 lecciones de la unidad 4 de Inglés I.' },
+    { id: 'u5', icon: '🌦️', name: '1º · Unit 5 superada', how: 'Completa las 7 lecciones de la unidad 5 de Inglés I.' },
+    { id: 'all', icon: '👑', name: 'Inglés I completo', how: 'Completa las 31 lecciones de 1º ASIR.' },
     { id: 'b1', icon: '💼', name: '2º · Unit 1 superada', how: 'Completa las 8 lecciones de la unidad 1 de Inglés II.' },
     { id: 'b2', icon: '🕰️', name: '2º · Unit 2 superada', how: 'Completa las 8 lecciones de la unidad 2 de Inglés II.' },
     { id: 'b3', icon: '🔮', name: '2º · Unit 3 superada', how: 'Completa las 8 lecciones de la unidad 3 de Inglés II.' },
     { id: 'all2', icon: '🎓', name: 'Inglés II completo', how: 'Completa las 24 lecciones de 2º ASIR.' },
     { id: 'rush', icon: '⏱️', name: 'Hora punta', how: 'Acierta 12 preguntas en un contrarreloj.' },
     { id: 'hunt', icon: '🔎', name: 'Ojo de lince', how: 'Corrige todos los errores de un texto.' },
-    { id: 'huntall', icon: '🕵️', name: 'Detective', how: 'Corrige los tres textos de la caza de errores de un curso.' },
+    { id: 'huntall', icon: '🕵️', name: 'Detective', how: 'Corrige todos los textos de la caza de errores de un curso.' },
     { id: 'forge', icon: '⚒️', name: 'Herrero', how: 'Encadena 15 verbos seguidos en la Forja.' },
     { id: 'rain', icon: '☔', name: 'Bajo la lluvia', how: 'Salva 20 frases en la Lluvia de preposiciones.' },
     { id: 'swipe', icon: '🎩', name: 'Muy formal', how: 'Acierta 15 en Formal o informal.' },
+    { id: 'future', icon: '🚀', name: 'Viajero del futuro', how: 'Acierta 15 en Futuro exprés (1º).' },
+    { id: 'feel', icon: '🥱', name: 'Nada aburrido', how: 'Acierta 15 en ¿Bored o boring? (1º).' },
     { id: 'tenses', icon: '🧭', name: 'Detective de tiempos', how: 'Acierta 15 en un Detective de tiempos (2º).' },
     { id: 'cond', icon: '🔀', name: 'Maestro del if', how: 'Acierta 15 en Condicionales (2º).' },
     { id: 'review', icon: '🩹', name: 'Cuentas saldadas', how: 'Vacía tu lista de repaso de fallos.' },
@@ -422,7 +426,7 @@
           ${
             course.id === 'c1'
               ? `<h1>Let's learn <em>English</em> together.</h1>
-          <p>La teoría de tus tres unidades de Inglés I, ejercicios que se corrigen solos y minijuegos para fijarlo: tiempos verbales, pronombres, preposiciones, vocabulario y writing.</p>`
+          <p>La teoría de tus cinco unidades de Inglés I, ejercicios que se corrigen solos y minijuegos para fijarlo: tiempos verbales, pronombres, preposiciones, adverbios, imperativo, adjetivos, vocabulario y writing.</p>`
               : `<h1>Let's review and <em>go further.</em></h1>
           <p>Inglés II: todos los tiempos de presente, pasado y futuro, used to y would, los cuatro condicionales, adjetivos -ed / -ing y verbos modales, con ejercicios y minijuegos.</p>`
           }
@@ -476,7 +480,7 @@
     const s = secOf(l);
     el.stage.innerHTML = `<div class="lesson">
       <article class="sheet">
-        <div class="sheet-head"><span><b>Unit ${u.n}</b> \\ ${l.course.subject}</span><span>${esc(u.title)}</span><span>${l.page} \\ ${l.course.pages}</span></div>
+        <div class="sheet-head"><span><b>Unit ${u.n}</b> \\ ${l.course.subject}</span><span>${esc(u.title)}</span><span>${l.page} \\ ${u.pages || l.course.pages}</span></div>
         <div class="sheet-main">
           <span class="sec-chip ${s[3]}">${s[0]} \\ ${esc(s[1])}</span>
           <h1>${esc(l.title)}</h1>
@@ -1530,7 +1534,7 @@
     const host = gameShell(g);
     const two = g.bins.length === 2;
     $('#bestTag').textContent = `récord ${best[g.id] || 0}`;
-    const what = g.kind === 'swipe' ? '¿es de una carta a un amigo (informal) o de una redacción o email formal?' : g.badge === 'cond' ? '¿qué condicional es: hecho general, posible, imaginario o lamento?' : '¿qué tiempo verbal pide la pista?';
+    const what = g.what || (g.kind === 'swipe' ? '¿es de una carta a un amigo (informal) o de una redacción o email formal?' : g.badge === 'cond' ? '¿qué condicional es: hecho general, posible, imaginario o lamento?' : '¿qué tiempo verbal pide la pista?');
     introScreen(
       host,
       `<p>Sale una frase: ${what} Tienes 60 segundos; cada fallo resta 3.</p>`,
