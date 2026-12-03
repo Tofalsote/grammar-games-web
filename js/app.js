@@ -1837,8 +1837,9 @@
         else location.hash = h;
         return;
       }
+      /* <html> también lleva data-course (colores del curso): solo cuentan los botones. */
       const cs = e.target.closest('[data-course]');
-      if (cs) {
+      if (cs && cs !== document.documentElement) {
         const c = COURSES.find((x) => x.id === cs.dataset.course);
         if (c && c !== course) {
           setCourse(c);
