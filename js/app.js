@@ -143,6 +143,9 @@
     [1700, 'Grammar Ninja'],
     [2300, 'Bookworm'],
     [3000, 'Shakespeare'],
+    [3800, 'Playwright'],
+    [4700, 'Laureate'],
+    [5700, 'Grammar Legend'],
   ];
 
   const BADGES = [
@@ -158,7 +161,9 @@
     { id: 'b1', icon: '💼', name: '2º · Unit 1 superada', how: 'Completa las 8 lecciones de la unidad 1 de Inglés II.' },
     { id: 'b2', icon: '🕰️', name: '2º · Unit 2 superada', how: 'Completa las 8 lecciones de la unidad 2 de Inglés II.' },
     { id: 'b3', icon: '🔮', name: '2º · Unit 3 superada', how: 'Completa las 8 lecciones de la unidad 3 de Inglés II.' },
-    { id: 'all2', icon: '🎓', name: 'Inglés II completo', how: 'Completa las 24 lecciones de 2º.' },
+    { id: 'b4', icon: '🗣️', name: '2º · Unit 4 superada', how: 'Completa las 8 lecciones de la unidad 4 de Inglés II.' },
+    { id: 'b5', icon: '🏆', name: '2º · Unit 5 superada', how: 'Completa las 8 lecciones de la unidad 5 de Inglés II.' },
+    { id: 'all2', icon: '🎓', name: 'Inglés II completo', how: 'Completa las 40 lecciones de 2º.' },
     { id: 'rush', icon: '⏱️', name: 'Hora punta', how: 'Acierta 12 preguntas en un contrarreloj.' },
     { id: 'hunt', icon: '🔎', name: 'Ojo de lince', how: 'Corrige todos los errores de un texto.' },
     { id: 'huntall', icon: '🕵️', name: 'Detective', how: 'Corrige todos los textos de la caza de errores de un curso.' },
@@ -169,6 +174,8 @@
     { id: 'feel', icon: '🥱', name: 'Nada aburrido', how: 'Acierta 15 en ¿Bored o boring? (1º).' },
     { id: 'tenses', icon: '🧭', name: 'Detective de tiempos', how: 'Acierta 15 en un Detective de tiempos (2º).' },
     { id: 'cond', icon: '🔀', name: 'Maestro del if', how: 'Acierta 15 en Condicionales (2º).' },
+    { id: 'voice', icon: '🎭', name: 'Doble cara', how: 'Acierta 15 en Voz y estilo (2º).' },
+    { id: 'domake', icon: '🧰', name: 'Do o make', how: 'Acierta 15 en Do o make (2º).' },
     { id: 'review', icon: '🩹', name: 'Cuentas saldadas', how: 'Vacía tu lista de repaso de fallos.' },
     { id: 'listen', icon: '🎧', name: 'Buen oído', how: 'Acierta un dictado.' },
   ];
