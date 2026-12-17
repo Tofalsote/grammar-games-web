@@ -146,6 +146,9 @@
     [3800, 'Playwright'],
     [4700, 'Laureate'],
     [5700, 'Grammar Legend'],
+    [6800, 'Professor'],
+    [8000, 'Polyglot'],
+    [9500, 'Grand Master'],
   ];
 
   const BADGES = [
@@ -157,7 +160,11 @@
     { id: 'u3', icon: '✈️', name: '1º · Unit 3 superada', how: 'Completa las 6 lecciones de la unidad 3 de Inglés I.' },
     { id: 'u4', icon: '💻', name: '1º · Unit 4 superada', how: 'Completa las 6 lecciones de la unidad 4 de Inglés I.' },
     { id: 'u5', icon: '🌦️', name: '1º · Unit 5 superada', how: 'Completa las 7 lecciones de la unidad 5 de Inglés I.' },
-    { id: 'all', icon: '👑', name: 'Inglés I completo', how: 'Completa las 31 lecciones de 1º.' },
+    { id: 'u6', icon: '🛒', name: '1º · Unit 6 superada', how: 'Completa las 7 lecciones de la unidad 6 de Inglés I.' },
+    { id: 'u7', icon: '🏛️', name: '1º · Unit 7 superada', how: 'Completa las 6 lecciones de la unidad 7 de Inglés I.' },
+    { id: 'u8', icon: '💬', name: '1º · Unit 8 superada', how: 'Completa las 6 lecciones de la unidad 8 de Inglés I.' },
+    { id: 'u9', icon: '🩺', name: '1º · Unit 9 superada', how: 'Completa las 7 lecciones de la unidad 9 de Inglés I.' },
+    { id: 'all', icon: '👑', name: 'Inglés I completo', how: 'Completa las 57 lecciones de 1º.' },
     { id: 'b1', icon: '💼', name: '2º · Unit 1 superada', how: 'Completa las 8 lecciones de la unidad 1 de Inglés II.' },
     { id: 'b2', icon: '🕰️', name: '2º · Unit 2 superada', how: 'Completa las 8 lecciones de la unidad 2 de Inglés II.' },
     { id: 'b3', icon: '🔮', name: '2º · Unit 3 superada', how: 'Completa las 8 lecciones de la unidad 3 de Inglés II.' },
@@ -172,6 +179,10 @@
     { id: 'swipe', icon: '🎩', name: 'Muy formal', how: 'Acierta 15 en Formal o informal.' },
     { id: 'future', icon: '🚀', name: 'Viajero del futuro', how: 'Acierta 15 en Futuro exprés (1º).' },
     { id: 'feel', icon: '🥱', name: 'Nada aburrido', how: 'Acierta 15 en ¿Bored o boring? (1º).' },
+    { id: 'trend', icon: '📈', name: 'Analista', how: 'Acierta 15 en Sube o baja (1º).' },
+    { id: 'apassive', icon: '🔄', name: '¿Quién lo hizo?', how: 'Acierta 15 en Activa o pasiva (1º).' },
+    { id: 'ukus', icon: '🇬🇧', name: 'UK o US', how: 'Acierta 15 en UK o US (1º).' },
+    { id: 'modals', icon: '💊', name: 'En la consulta', how: 'Acierta 15 en ¿Qué modal? (1º).' },
     { id: 'tenses', icon: '🧭', name: 'Detective de tiempos', how: 'Acierta 15 en un Detective de tiempos (2º).' },
     { id: 'cond', icon: '🔀', name: 'Maestro del if', how: 'Acierta 15 en Condicionales (2º).' },
     { id: 'voice', icon: '🎭', name: 'Doble cara', how: 'Acierta 15 en Voz y estilo (2º).' },
